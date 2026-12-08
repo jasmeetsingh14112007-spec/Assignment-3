@@ -1,0 +1,249 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f5;
+    color: #333;
+    padding: 25px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #263746;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    gap: 15px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.section {
+    background-color: white;
+    border: 1px solid #ccc;
+    min-height: 600px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.section h2 {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    font-size: 24px;
+}
+
+.content {
+    padding: 20px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.input-group {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+input, select {
+    padding: 11px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.input-group input,
+.input-group select {
+    flex: 1;
+    width: 100%;
+}
+
+button {
+    background-color: #dce3e9;
+    border: 1px solid #8795a1;
+    padding: 11px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #bdcbd6;
+}
+
+.message {
+    font-size: 13px;
+    margin-top: 10px;
+    color: #26734d;
+}
+
+.new-button {
+    display: block;
+    width: 70%;
+    margin: 30px auto 40px;
+    background-color: #34495e;
+    color: white;
+}
+
+.new-button:hover {
+    background-color: #263746;
+}
+
+.checkout-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.checkout-group select {
+    flex: 1;
+    min-width: 120px;
+}
+
+.checkout-group input {
+    width: 55px;
+    text-align: center;
+}
+
+.number-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    gap: 8px;
+    justify-content: center;
+    margin: 40px auto;
+}
+
+.number-buttons button {
+    height: 48px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.number-buttons button.selected {
+    background-color: #34495e;
+    color: white;
+}
+
+.cart-area {
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.cart-area ul {
+    padding-left: 20px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.pay-button {
+    display: block;
+    width: 100%;
+    margin-top: 35px;
+    padding: 14px;
+    background-color: #34495e;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.pay-button:hover {
+    background-color: #263746;
+}
+
+/* RECEIPT */
+
+#receipt {
+    border: 1px solid #aaa;
+    padding: 12px;
+    background-color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.receipt-message {
+    color: #777;
+    text-align: center;
+    padding: 20px 5px;
+    font-size: 14px;
+}
+
+.receipt-date {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.receipt-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.receipt-table th,
+.receipt-table td {
+    border: 1px solid #ccc;
+    padding: 7px 3px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.receipt-table th {
+    background-color: #e8edf1;
+}
+
+.receipt-total {
+    border-top: 1px solid #aaa;
+    margin-top: 12px;
+    padding-top: 10px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.grand-total {
+    font-size: 17px;
+    font-weight: bold;
+    color: #263746;
+    border-top: 1px solid #aaa;
+    padding-top: 8px;
+}
+
+@media (max-width: 1000px) {
+    .main-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 12px;
+    }
+
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        min-height: auto;
+    }
+}

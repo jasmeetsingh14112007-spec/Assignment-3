@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cashier Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cashier Calculator</h1>
+    <p class="subtitle">Simple and easy shopping checkout system</p>
+
+    <div class="main-container">
+
+        <!-- ADMIN SECTION -->
+        <section class="section">
+
+            <h2>Admin</h2>
+
+            <div class="content">
+
+                <h3>Add a New Product</h3>
+
+                <div class="input-group">
+                    <input type="text" id="productName"
+                        placeholder="Enter product name">
+
+                    <button id="addProduct">Add Product</button>
+                </div>
+
+                <p id="productMessage" class="message"></p>
+
+                <h3>Set Product Price</h3>
+
+                <div class="input-group">
+                    <select id="adminProduct">
+                        <option value="">Select Product</option>
+                    </select>
+
+                    <input type="number" id="productPrice"
+                        placeholder="Enter price" min="0" step="0.01">
+
+                    <button id="addPrice">Add Price</button>
+                </div>
+
+                <p id="priceMessage" class="message"></p>
+
+            </div>
+        </section>
+
+
+        <!-- CHECKOUT SECTION -->
+        <section class="section">
+
+            <h2>Checkout</h2>
+
+            <div class="content">
+
+                <button id="newTransaction" class="new-button">
+                    New Transaction
+                </button>
+
+                <h3>Select Product and Quantity</h3>
+
+                <div class="checkout-group">
+
+                    <select id="checkoutProduct">
+                        <option value="">Select Product</option>
+                    </select>
+
+                    <label for="unit">Unit:</label>
+
+                    <input type="text" id="unit"
+                        value="1" readonly>
+
+                    <button id="addToCart">Add to Cart</button>
+
+                </div>
+
+                <div class="number-buttons">
+
+                    <button class="number" data-number="1">1</button>
+                    <button class="number" data-number="2">2</button>
+                    <button class="number" data-number="3">3</button>
+                    <button class="number" data-number="4">4</button>
+                    <button class="number" data-number="5">5</button>
+                    <button class="number" data-number="6">6</button>
+                    <button class="number" data-number="7">7</button>
+                    <button class="number" data-number="8">8</button>
+                    <button class="number" data-number="9">9</button>
+
+                </div>
+
+                <p id="cartMessage" class="message"></p>
+                <button id="payButton" class="pay-button">
+                    Pay
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- RECEIPT SECTION -->
+        <section class="section">
+
+            <h2>Receipt</h2>
+
+            <div class="content">
+
+                <div id="receipt">
+
+                    <p class="receipt-message">
+                        Your receipt will appear here after payment.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
